@@ -3,7 +3,10 @@
 **A real iPhone, driven by Claude, Cursor or any MCP agent, while your Mac stays 100% yours.**
 No cable. No iPhone Mirroring. No window stealing your screen. No jailbreak.
 
-<!-- DEMO CLIP GOES HERE: 20 seconds of an agent working a real iPhone, phone on a desk, no cable in shot -->
+<p align="center">
+  <a href="demo.mp4"><img src="demo.gif" width="720" alt="An agent switches a real iPhone to Dark Mode, opens Calculator and works out 128 × 42 over Wi-Fi"></a>
+</p>
+<p align="center"><sub>One take on a real iPhone at 1× speed, recorded from the phone's own screen stream. Status bar cropped. <a href="demo.mp4">Watch the full-quality MP4</a>.</sub></p>
 
 ![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)
 ![MCP server](https://img.shields.io/badge/MCP-server-blue)
