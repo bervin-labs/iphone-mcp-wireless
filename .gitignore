@@ -1,0 +1,7 @@
+.state.json
+*-state.json
+__pycache__/
+*.png
+*.jpg
+wda
+*.log
