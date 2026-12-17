@@ -4,9 +4,9 @@
 No cable. No iPhone Mirroring. No window stealing your screen. No jailbreak.
 
 <p align="center">
-  <a href="no-cable.mp4"><img src="no-cable.gif" width="720" alt="NO CABLE: an agent drives a real iPhone over Wi-Fi while the Mac stays untouched"></a>
+  <a href="devloop.mp4"><img src="devloop.gif" width="720" alt="An agent finds a bug in an app on a real iPhone, patches it, rebuilds over Wi-Fi and re-tests"></a>
 </p>
-<p align="center"><sub><a href="no-cable.mp4">Watch the MP4</a> · <a href="#the-raw-take">See the raw, unedited take</a></sub></p>
+<p align="center"><sub><a href="devloop.mp4">Watch the MP4</a> · <a href="#more-clips">More clips</a> · <a href="#the-raw-take">The raw, unedited take</a></sub></p>
 
 ![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)
 ![MCP server](https://img.shields.io/badge/MCP-server-blue)
@@ -62,6 +62,12 @@ That's it. The agent starts in 10 to 16 seconds and your phone starts moving by 
 | Leaves your Mac screen alone | Yes | No, takes the screen each click | Yes | Yes |
 | Built for AI agents (MCP) | Yes | Depends | Mostly no | Mostly no |
 | Cost | Free, MIT | Free | Free | Paid per minute |
+
+## More clips
+
+<p align="center">
+  <a href="no-cable.mp4"><img src="no-cable.gif" width="720" alt="NO CABLE: an agent drives a real iPhone over Wi-Fi while the Mac stays untouched"></a>
+</p>
 
 ## The raw take
 
@@ -199,6 +205,10 @@ Apple's UI-testing framework.
   locks mid-job, the agent stops.
 - **Same local network only.** Tailscale or the internet won't do: the CoreDevice link is found over
   the local network.
+- **If the phone's Wi-Fi address does not answer** (some routers block device-to-device traffic), use the
+  phone's CoreDevice tunnel address instead, for example `http://[fdcf:49e9:db3b::1]:8100`. It still runs
+  over the same Wi-Fi link with no cable. Set it as `IPHONE_URL`; `iphone.py` accepts
+  bracketed IPv6 addresses. Tested on one setup only.
 - **Passcode and Face ID prompts are yours to answer.** The agent cannot and should not.
 - **Tested on one setup so far:** one Mac, one iPhone 17 Pro Max on iOS 27.2.1. Other phones and
   iOS versions are untested. Reports welcome.

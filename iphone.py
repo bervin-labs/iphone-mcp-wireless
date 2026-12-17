@@ -89,8 +89,8 @@ def discover_url():
 class WDA:
     def __init__(self, url=None):
         self.url = url or discover_url()
-        m = re.match(r"http://([^:/]+):(\d+)", self.url)
-        self.host, self.port = m.group(1), int(m.group(2))
+        m = re.match(r"http://(?:\[([^\]]+)\]|([^:/]+)):(\d+)", self.url)
+        self.host, self.port = m.group(1) or m.group(2), int(m.group(3))
         self.conn = None
         self.sid = None
 
