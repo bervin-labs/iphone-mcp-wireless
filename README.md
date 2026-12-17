@@ -4,14 +4,21 @@
 No cable. No iPhone Mirroring. No window stealing your screen. No jailbreak.
 
 <p align="center">
-  <a href="demo.mp4"><img src="demo.gif" width="720" alt="An agent switches a real iPhone to Dark Mode, opens Calculator and works out 128 × 42 over Wi-Fi"></a>
+  <a href="no-cable.mp4"><img src="no-cable.gif" width="720" alt="NO CABLE: an agent drives a real iPhone over Wi-Fi while the Mac stays untouched"></a>
 </p>
-<p align="center"><sub>One take on a real iPhone at 1× speed, recorded from the phone's own screen stream. Status bar cropped. <a href="demo.mp4">Watch the full-quality MP4</a>.</sub></p>
+<p align="center"><sub><a href="no-cable.mp4">Watch the MP4</a> · <a href="#the-raw-take">See the raw, unedited take</a></sub></p>
 
 ![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)
 ![MCP server](https://img.shields.io/badge/MCP-server-blue)
 ![Platform: macOS to iOS](https://img.shields.io/badge/platform-macOS%20%E2%86%92%20iOS-lightgrey)
 ![No pip, no Node](https://img.shields.io/badge/pip%20%2F%20node-none-brightgreen)
+
+**Two lines to plug it into Claude Code** (after the [one-time setup](#one-time-setup)):
+
+```bash
+git clone https://github.com/bervin-labs/iphone-mcp-wireless && cd iphone-mcp-wireless
+claude mcp add iphone -- python3 "$PWD/mcp_server.py"
+```
 
 ## Why this is wild
 
@@ -45,6 +52,24 @@ That's it. The agent starts in 10 to 16 seconds and your phone starts moving by 
 ```json
 { "mcpServers": { "iphone": { "command": "python3", "args": ["/full/path/to/iphone-mcp-wireless/mcp_server.py"] } } }
 ```
+
+## How it compares
+
+| | This | iPhone Mirroring + desktop automation | Cable tools (USB) | Cloud device farms |
+|---|---|---|---|---|
+| Real iPhone on your desk | Yes | Yes | Yes | Rented phone |
+| Works without a cable | Yes | Yes | No | Yes |
+| Leaves your Mac screen alone | Yes | No, takes the screen each click | Yes | Yes |
+| Built for AI agents (MCP) | Yes | Depends | Mostly no | Mostly no |
+| Cost | Free, MIT | Free | Free | Paid per minute |
+
+## The raw take
+
+<p align="center">
+  <a href="demo.mp4"><img src="demo.gif" width="720" alt="An agent switches a real iPhone to Dark Mode, opens Calculator and works out 128 × 42 over Wi-Fi"></a>
+</p>
+<p align="center"><sub>One take on a real iPhone at 1× speed, recorded from the phone's own screen stream. Status bar cropped. <a href="demo.mp4">Watch the MP4</a>.</sub></p>
+
 
 ## What you can build
 
@@ -217,4 +242,4 @@ Standing on the shoulders of [Appium WebDriverAgent](https://github.com/appium/W
 
 MIT. See [LICENSE](LICENSE).
 
-If this saved you a cable, a star helps other people find it.
+If this saved you a cable, a star helps the next person find it.
